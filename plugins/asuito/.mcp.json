@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "asuito": {
+      "type": "http",
+      "url": "https://asuito.com/mcp"
+    }
+  }
+}

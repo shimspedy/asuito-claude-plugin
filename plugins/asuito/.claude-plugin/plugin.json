@@ -1,0 +1,9 @@
+{
+  "name": "asuito",
+  "version": "1.0.0",
+  "description": "Asuito for Claude: your site's traffic, search rankings, keywords, backlinks, site audits, AI search visibility, newsletters and contacts, over MCP, with workflow skills for weekly reviews, SEO audits, keyword plans and campaigns. Sign in with your Asuito account when Claude asks.",
+  "author": { "name": "Asuito", "email": "hello@asuito.com", "url": "https://asuito.com" },
+  "homepage": "https://asuito.com",
+  "license": "MIT",
+  "keywords": ["analytics", "seo", "rank-tracking", "keyword-research", "newsletter", "crm", "mcp"]
+}

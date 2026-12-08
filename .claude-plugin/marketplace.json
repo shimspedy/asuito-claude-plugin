@@ -1,0 +1,13 @@
+{
+  "name": "asuito",
+  "owner": { "name": "Asuito", "email": "hello@asuito.com" },
+  "metadata": { "description": "Asuito's plugin for Claude Code: analytics, SEO and audience over MCP, with workflow skills." },
+  "plugins": [
+    {
+      "name": "asuito",
+      "source": "./plugins/asuito",
+      "description": "Your site's analytics, SEO (keywords, rankings, backlinks, audits, AI search) and audience (newsletters, contacts, campaigns) over MCP, with skills for a weekly review, SEO audit, keyword plan, rank check and newsletter campaign.",
+      "category": "productivity"
+    }
+  ]
+}
